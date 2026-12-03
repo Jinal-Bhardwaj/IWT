@@ -1,0 +1,24 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+.container {
+    background-color: white;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+a {
+    color: green;
+    text-decoration: none;
+}
