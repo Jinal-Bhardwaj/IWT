@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News Portal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; font-size: 1rem; background: #f0f0f0; }
+    header { background: #1c2833; color: #fff; text-align: center;
+             padding: 4vh 2vw; font-size: 5vw; }
+    .container { display: grid; grid-template-columns: 1fr; gap: 2%; padding: 3%; }
+    article { background: #fff; padding: 1.2em; border-radius: 6px; }
+    article img { max-width: 100%; height: auto; }
+    article h2 { font-size: 1.2em; margin: 0.5em 0; }
+
+    /* Tablet : 600px and above */
+    @media (min-width: 600px) {
+      header { font-size: 3vw; }
+      .container { grid-template-columns: repeat(2, 1fr); }
+    }
+    /* Desktop : 992px and above */
+    @media (min-width: 992px) {
+      header { font-size: 2.2rem; }
+      .container { grid-template-columns: repeat(3, 1fr); max-width: 1100px; margin: auto; }
+    }
+    /* Mobile only */
+    @media (max-width: 599px) {
+      article { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>Daily News</header>
+  <div class="container">
+    <article><img src="n1.jpg" alt="Sports"><h2>Sports: Team wins final</h2><p>The home team clinched the title in the last over.</p></article>
+    <article><img src="n2.jpg" alt="Tech"><h2>Tech: New AI chip launched</h2><p>The chip promises faster processing at lower power.</p></article>
+    <article><img src="n3.png" alt="Education"><h2>Education: Exam dates out</h2><p>Universities announced the schedule for the semester exams.</p></article>
+    <article><img src="n4.jpg" alt="Weather"><h2>Weather: Cold wave alert</h2><p>Temperatures are expected to drop across north India.</p></article>
+    <article><img src="n5.png" alt="Business"><h2>Business: Markets rise</h2><p>Indices closed higher led by IT stocks.</p></article>
+    <article><img src="n6.jpg" alt="Health"><h2>Health: Winter care tips</h2><p>Doctors advise a balanced diet and regular exercise.</p></article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; font-size: 18px; color: #222; background: #fff; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 10px; top: 10px; background: #ff0; padding: 6px; }
+    a:focus, button:focus, input:focus, select:focus {
+      outline: 3px solid #0057d8; outline-offset: 2px; }
+    nav a { margin-right: 14px; color: #0b3d91; }
+    button { background: #0b3d91; color: #fff; padding: 10px 18px; border: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <img src="chitkaralogo.jpg" alt="Chitkara University logo" width="140">
+    <nav aria-label="Main navigation">
+      <a href="#main">Home</a>
+      <a href="#form">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Student Portal</h1>
+    <figure>
+      <img src="campus.jpg" alt="Several students read books and study together at tables in a university library. Bookshelves and glass-walled study areas surround them; a handwritten notice is visible but its text is too small to read. The calm, focused scene includes one student standing with an open book and others reading or writing." width="400">
+      <figcaption>Campus view</figcaption>
+    </figure>
+    <form id="form" aria-labelledby="ftitle">
+      <h2 id="ftitle">Contact Us</h2>
+      <label for="nm">Full name (required)</label>
+      <input type="text" id="nm" name="nm" required aria-required="true"><br><br>
+      <label for="em">Email address</label>
+      <input type="email" id="em" name="em" aria-describedby="hint">
+      <small id="hint">We will never share your email.</small><br><br>
+      <label for="dept">Department</label>
+      <select id="dept"><option>CSE</option><option>ECE</option></select><br><br>
+      <button type="submit">Send</button>
+      <p role="status" aria-live="polite" id="status"></p>
+    </form>
+  </main>
+  <footer><p>&copy; 2026 Chitkara University</p></footer>
+</body>
+</html>

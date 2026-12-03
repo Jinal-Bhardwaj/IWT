@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; }
+    nav { background: #b3202a; padding: 12px; }
+    nav a { color: #fff; margin-right: 18px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    section { background: #fff; margin: 20px; padding: 20px; border-radius: 8px; }
+    label, input, textarea { display: block; margin: 8px 0; width: 100%; max-width: 360px; }
+    input, textarea { padding: 8px; }
+    button { background: #b3202a; color: #fff; border: none; padding: 10px 20px;
+             border-radius: 5px; cursor: pointer; }
+    button:hover { background: #8a1820; }
+    #msg { color: #1b7e3b; font-weight: bold; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a><a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+  <section id="home">
+    <h1>Welcome to the Student Portal</h1>
+    <p>Access your courses, notices and submit feedback from one place.</p>
+  </section>
+  <section id="courses">
+    <h2>My Courses</h2>
+    <ul><li>Introduction to Web Technologies</li><li>Structured Programming Concepts</li></ul>
+    <button type="button">View All Courses</button>
+  </section>
+  <section id="feedback">
+    <h2>Feedback Form</h2>
+    <form onsubmit="return showMsg(event)">
+      <label for="n">Name</label>
+      <input id="n" type="text" required>
+      <label for="c">Comments</label>
+      <textarea id="c" rows="4" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="msg"></p>
+  </section>
+  <script>
+    function showMsg(e) {
+      e.preventDefault();
+      document.getElementById("msg").textContent = "Thank you! Your feedback has been submitted.";
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

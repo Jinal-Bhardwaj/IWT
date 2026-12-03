@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #fff8e1; }
+    header { background: #e65100; color: #fff; text-align: center; padding: 20px; }
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 25px;
+    }
+    .item {
+      flex: 1 1 250px;
+      max-width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    .item h3 { color: #bf360c; margin-bottom: 8px; }
+    .item p { color: #555; flex-grow: 1; margin-bottom: 10px; }
+    .row { display: flex; justify-content: space-between; align-items: center; }
+    .row button { background: #e65100; color: #fff; border: 0; padding: 6px 12px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header><h1>Tasty Bites Menu</h1></header>
+  <div class="menu">
+    <div class="item"><h3>Paneer Tikka</h3><p>Grilled cottage cheese with spices.</p>
+      <div class="row"><span>Rs. 220</span><button>Order</button></div></div>
+    <div class="item"><h3>Veg Burger</h3><p>Crispy patty with fresh veggies and sauce.</p>
+      <div class="row"><span>Rs. 120</span><button>Order</button></div></div>
+    <div class="item"><h3>Masala Dosa</h3><p>South Indian crepe with potato filling.</p>
+      <div class="row"><span>Rs. 140</span><button>Order</button></div></div>
+    <div class="item"><h3>Cold Coffee</h3><p>Chilled creamy coffee with ice cream.</p>
+      <div class="row"><span>Rs. 90</span><button>Order</button></div></div>
+  </div>
+</body>
+</html>

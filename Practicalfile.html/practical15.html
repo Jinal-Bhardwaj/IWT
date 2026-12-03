@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo Classes and Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; background: #fdfefe; }
+    a { color: #2874a6; text-decoration: none; }
+    a:hover { color: #c0392b; text-decoration: underline; }
+    a:active { color: #27ae60; }
+    input:focus { outline: none; border: 2px solid #8e44ad; background: #f5eef8; }
+    li:first-child { font-weight: bold; }
+    li:last-child { color: #c0392b; }
+    li:nth-child(even) { background: #eaf2f8; }
+    li:not(:last-child) { border-bottom: 1px dashed #aaa; }
+
+    p::first-letter { font-size: 2.5em; color: #b9770e; float: left; margin-right: 6px; }
+    p::first-line { font-variant: small-caps; }
+    ::selection { background: #f7dc6f; color: #000; }
+
+    h2::before { content: "\2605 "; color: gold; }
+    h2::after  { content: " \2605"; color: gold; }
+    .required::after { content: " *"; color: red; }
+    a[href^="http"]::after { content: " \2197"; font-size: 0.8em; }
+    .tooltip::before { content: attr(data-tip); display: none; background: #333;
+                       color: #fff; padding: 4px 8px; border-radius: 4px; margin-right: 8px; }
+    .tooltip:hover::before { display: inline-block; }
+  </style>
+</head>
+<body>
+  <h2>Pseudo Elements Demo</h2>
+  <p>Pseudo-elements allow us to style specific parts of an element and to
+     insert content without changing the HTML structure.</p>
+  <ul>
+    <li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>Deployment</li>
+  </ul>
+  <label class="required">Name: <input type="text"></label><br><br>
+  <a href="https://developer.mozilla.org">MDN Web Docs</a><br><br>
+  <span class="tooltip" data-tip="Hello from ::before">Hover over me</span>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #1b2631; color: #fff;
+           text-align: center; padding: 30px; }
+    /* Transition + transform on image */
+    .img-box img { width: 220px; border-radius: 10px;
+                   transition: transform 0.5s ease, box-shadow 0.5s; }
+    .img-box img:hover { transform: scale(1.15) rotate(5deg);
+                         box-shadow: 0 0 20px #f1c40f; }
+    /* Button transition */
+    .btn { background: #e74c3c; color: #fff; border: 0; padding: 12px 28px;
+           font-size: 16px; border-radius: 6px; cursor: pointer;
+           transition: background 0.4s, transform 0.3s; }
+    .btn:hover { background: #2ecc71; transform: translateY(-5px) skewX(-8deg); }
+    /* Card flip-up effect */
+    .card { width: 220px; padding: 20px; margin: 30px auto; background: #2e86c1;
+            border-radius: 12px; transition: transform 0.4s; }
+    .card:hover { transform: translateY(-12px) rotate(-3deg); }
+    /* Keyframe animations */
+    .ball { width: 60px; height: 60px; background: #f1c40f; border-radius: 50%;
+            margin: 30px auto; animation: bounce 1.2s infinite alternate ease-in-out; }
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to   { transform: translateY(-80px); background: #e67e22; }
+    }
+    .loader { width: 50px; height: 50px; border: 6px solid #fff;
+              border-top-color: #e74c3c; border-radius: 50%;
+              margin: 20px auto; animation: spin 1s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .title { animation: fade 3s ease-in-out infinite; }
+    @keyframes fade { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+  </style>
+</head>
+<body>
+  <h1 class="title">CSS Transforms, Transitions and Animations</h1>
+  <div class="img-box"><img src="nature.jpg" alt="Nature"></div>
+  <p><button class="btn">Hover Me</button></p>
+  <div class="card">Hover Card</div>
+  <div class="ball"></div>
+  <div class="loader"></div>
+</body>
+</html>

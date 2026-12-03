@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Cards</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #ecf0f1; margin: 0; padding: 30px; }
+    .card {
+      width: 280px;
+      height: 340px;
+      margin: 15px;
+      padding: 20px;
+      border: 2px solid #34495e;
+      border-radius: 12px;
+      background-color: #ffffff;
+      box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+      display: inline-block;
+      vertical-align: top;
+    }
+    .card img { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; }
+    .card h3 { margin: 12px 0 6px; color: #2c3e50; }
+    .card p { margin: 0 0 10px; color: #555; font-size: 14px; }
+    .price { font-weight: bold; color: #c0392b; }
+    .btn { background: #27ae60; color: #fff; padding: 8px 16px;
+           border: none; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="laptop.jpg" alt="Laptop">
+    <h3>Student Laptop</h3>
+    <p>14-inch display, 16 GB RAM, 512 GB SSD.</p>
+    <p class="price">Rs. 55,000</p>
+    <button class="btn">Buy Now</button>
+  </div>
+  <div class="card">
+    <img src="headphones.jpg" alt="Headphones">
+    <h3>Wireless Headphones</h3>
+    <p>Noise cancellation with 30 hours battery.</p>
+    <p class="price">Rs. 3,499</p>
+    <button class="btn">Buy Now</button>
+  </div>
+</body>
+</html>
