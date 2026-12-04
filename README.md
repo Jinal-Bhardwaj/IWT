@@ -1,3 +1,1 @@
-This is the compilation of IWT practicals of  jinal bhardwaj 
-\n
-Roll number- 2610990609
+This is the compilation of IWT practicals of  jinal bhardwaj, Roll number- 2610990609.
