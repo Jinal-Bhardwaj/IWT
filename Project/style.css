@@ -1,3 +1,4 @@
+
 /* General Styling */
 * {
     margin: 0;
@@ -13,7 +14,7 @@ body {
 
 /* Navigation Bar */
 .navbar {
-    background-color: #8b0000;
+    background: linear-gradient(90deg, #650000, #8b0000);
     padding: 15px;
 }
 
@@ -34,10 +35,15 @@ body {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(120deg, #650000, #b22222);
+    background:
+        linear-gradient(rgba(80, 0, 0, 0.78),
+                        rgba(139, 0, 0, 0.82)),
+        url("https://images.unsplash.com/photo-1562774053-701939374585");
+    background-size: cover;
+    background-position: center;
     color: white;
     text-align: center;
-    padding: 100px 20px;
+    padding: 115px 20px;
 }
 
 .hero h1 {
@@ -104,6 +110,15 @@ section {
     line-height: 1.8;
 }
 
+/* Campus Image Gallery */
+.campus-gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
 /* Cards */
 .custom-card {
     background: white;
@@ -117,7 +132,7 @@ section {
 }
 
 .custom-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(139, 0, 0, 0.18);
 }
 
@@ -143,7 +158,7 @@ section {
 
 /* Registration Section */
 .registration {
-    background: #fff0f0;
+    background: linear-gradient(120deg, #fff0f0, #f7f8fc);
 }
 
 .form-control,
@@ -195,5 +210,9 @@ footer a:hover {
 
     section {
         padding: 45px 0;
+    }
+
+    .campus-gallery img {
+        height: 200px;
     }
 }
